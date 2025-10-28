@@ -1,0 +1,19 @@
+Java Runtime Env
+
+there are 4 types of Areas in java.
+
+1.) Areas of JRE
+  -> Mehtod Area - it stores all the methods blocks.  
+  -> Class Static area - every class will have a dedicated memory to store all the static members is known as ....
+                       - and the name is as same as the class name.
+  -> Stack area - stack area is used for execution.
+                - JVM first calles the main method.
+  -> Heap area
+
+
+JVM - this will always call main method first. (its its job.)
+
+
+can we create a class without the mai method?
+ans: we can create class without main method, but cannot be execited.
+
