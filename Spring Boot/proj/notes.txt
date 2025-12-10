@@ -1,0 +1,11 @@
+-----------------------------------Dependencies-----------------------------------
+- 3rd party libs and frameworks we use in our project.
+- You can go to maven central and there you can find dependencies for our projects.
+- So to use this dependency in our project, we co search for this dependency, we click on the dependency, and then we have to copy a small snippet of code to our pom.xml file.
+- In here we search for spring-boot-starter-web, and copy the snippet in pom.xml file.
+- When we add dependencies to our project, we click a "m" icon that will appear on the top of our code page.
+- This icon is for reloading our maven project, and intellij will download our new dependencies.
+
+- Another method is to add dependencies using command, ctrl+n:
+    - Here you can find the list of dependencies.
+    - If doesn't show anything, remove intellij and install again.
